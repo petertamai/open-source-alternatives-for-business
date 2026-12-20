@@ -46,7 +46,7 @@ Many of the projects below also sell a hosted version, if you want open source w
 
 | You pay for | Their lowest paid plan | Open source option | Stars | Good to know |
 |---|---|---|---|---|
-| **Semrush**, Ahrefs | Semrush $139 a month. Ahrefs Starter $29 | **[Open SEO](https://github.com/every-app/open-seo)** | 31,001 | New in 2026. The biggest price gap on this page |
+| **Semrush**, Ahrefs | Semrush $139 a month. Ahrefs Starter $29 | **[Open SEO](https://github.com/every-app/open-seo)** | 31,001 | New in 2026. The software is free, the SEO data is not: you bring your own DataForSEO data key and pay for what you use. Their hosted version is $10 a month plus data |
 | **Buffer**, Hootsuite | Buffer $5 a month per channel | **[Postiz](https://github.com/gitroomhq/postiz-app)** | 44,177 | Schedule social media posts |
 | **Mailchimp** | Essentials, $13 a month (promo price) | **[listmonk](https://github.com/knadh/listmonk)** | 24,761 | Newsletters only, no automation. You write the email design yourself. Users like it |
 | **HubSpot Marketing** | Starter from $7 to $20 per seat a month | **[Mautic](https://github.com/mautic/mautic)** | 11,255 | Full marketing automation, but older and heavy. Users call it slow |
@@ -74,7 +74,7 @@ Many of the projects below also sell a hosted version, if you want open source w
 |---|---|---|---|---|
 | **Notion** | Plus, $10 per seat a month | **[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** or **[Docmost](https://github.com/docmost/docmost)** | 80,670 / 22,694 | Notes, wiki, tasks. AppFlowy works offline |
 | **Jira** | Standard, $8.48 per user a month | **[Plane](https://github.com/makeplane/plane)** | 64,434 | Project and task tracking |
-| **Slack** | Pro, $8.75 per user a month | **[Mattermost](https://github.com/mattermost/mattermost)** | 39,883 | Team chat. Read their current limits on message history before you choose |
+| **Slack** | Pro, $8.75 per user a month | **[Mattermost](https://github.com/mattermost/mattermost)** | 39,883 | Team chat. An issue on their GitHub reports that the free version restricts access to older messages after 10,000. Check the current limit before you choose |
 | **Airtable** | Team, $20 per user a month | **[Baserow](https://github.com/baserow/baserow)** or **[Grist](https://github.com/gristlabs/grist-core)** | 6,579 / 12,224 | Spreadsheet that works like a database |
 | **Google Workspace** (Drive, Docs) | Business Starter, 275 Thai baht per user a month (local price) | **[Nextcloud](https://github.com/nextcloud/server)** | 37,900 | Your own file cloud, calendar and documents |
 | **Granola**, Otter | Granola Business, $14 per user a month | **[Meetily](https://github.com/Zackriya-Solutions/meetily)** | 33,584 | AI meeting notes that stay on your computer |
